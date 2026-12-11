@@ -1,0 +1,91 @@
+snr_db,freq_drift_hz,condition,estimator,segment,n,mean_abs_deg,bias_deg,consistency,within_45_deg
+-5,0.0,bursts,Sine fit,all,35640,27.98,-1.814,0.787,0.796
+-5,0.0,bursts,Sine fit,between,19417,41.139,-4.622,0.657,0.664
+-5,0.0,bursts,Sine fit,onset,4684,24.121,1.713,0.848,0.852
+-5,0.0,bursts,Sine fit,peak,6840,6.748,-0.213,0.987,0.998
+-5,0.0,bursts,Sine fit,decay,4699,8.357,0.569,0.98,0.991
+-5,0.0,bursts,Causal Hilbert,all,35640,43.414,-11.333,0.63,0.637
+-5,0.0,bursts,Causal Hilbert,between,19417,57.123,-28.487,0.509,0.486
+-5,0.0,bursts,Causal Hilbert,onset,4684,38.318,-5.761,0.691,0.692
+-5,0.0,bursts,Causal Hilbert,peak,6840,20.787,8.887,0.907,0.89
+-5,0.0,bursts,Causal Hilbert,decay,4699,24.785,-4.758,0.85,0.84
+-5,0.0,bursts,AR-Hilbert,all,35640,39.593,-11.585,0.672,0.681
+-5,0.0,bursts,AR-Hilbert,between,19417,55.569,-14.227,0.484,0.494
+-5,0.0,bursts,AR-Hilbert,onset,4684,34.752,-11.453,0.749,0.736
+-5,0.0,bursts,AR-Hilbert,peak,6840,14.613,-11.521,0.968,0.979
+-5,0.0,bursts,AR-Hilbert,decay,4699,14.761,-6.205,0.949,0.966
+-5,0.0,steady,Sine fit,all,35640,9.241,0.325,0.979,0.999
+-5,0.0,steady,Causal Hilbert,all,35640,16.436,-7.831,0.941,0.958
+-5,0.0,steady,AR-Hilbert,all,35640,15.288,-8.124,0.956,0.982
+0,0.0,bursts,Sine fit,all,35640,16.406,-1.222,0.91,0.921
+0,0.0,bursts,Sine fit,between,19417,24.558,-2.666,0.851,0.861
+0,0.0,bursts,Sine fit,onset,4684,12.918,0.806,0.952,0.976
+0,0.0,bursts,Sine fit,peak,6840,3.785,-0.124,0.996,1.0
+0,0.0,bursts,Sine fit,decay,4699,4.566,0.347,0.994,1.0
+0,0.0,bursts,Causal Hilbert,all,35640,34.816,-11.442,0.74,0.726
+0,0.0,bursts,Causal Hilbert,between,19417,45.576,-25.498,0.661,0.6
+0,0.0,bursts,Causal Hilbert,onset,4684,27.104,-5.272,0.827,0.815
+0,0.0,bursts,Causal Hilbert,peak,6840,18.925,9.271,0.926,0.921
+0,0.0,bursts,Causal Hilbert,decay,4699,21.17,-5.1,0.888,0.875
+0,0.0,bursts,AR-Hilbert,all,35640,26.825,-9.931,0.829,0.819
+0,0.0,bursts,AR-Hilbert,between,19417,37.549,-10.382,0.717,0.69
+0,0.0,bursts,AR-Hilbert,onset,4684,21.174,-10.64,0.906,0.912
+0,0.0,bursts,AR-Hilbert,peak,6840,11.861,-11.08,0.989,0.997
+0,0.0,bursts,AR-Hilbert,decay,4699,9.929,-6.236,0.983,0.998
+0,0.0,steady,Sine fit,all,35640,5.147,0.159,0.994,1.0
+0,0.0,steady,Causal Hilbert,all,35640,10.619,-7.943,0.983,0.998
+0,0.0,steady,AR-Hilbert,all,35640,10.286,-7.955,0.985,1.0
+5,0.0,bursts,Sine fit,all,35640,8.729,-0.796,0.974,0.991
+5,0.0,bursts,Sine fit,between,19417,12.961,-1.603,0.957,0.984
+5,0.0,bursts,Sine fit,onset,4684,6.973,0.365,0.986,0.999
+5,0.0,bursts,Sine fit,peak,6840,2.156,-0.079,0.999,1.0
+5,0.0,bursts,Sine fit,decay,4699,2.561,0.212,0.998,1.0
+5,0.0,bursts,Causal Hilbert,all,35640,28.224,-11.44,0.819,0.802
+5,0.0,bursts,Causal Hilbert,between,19417,35.278,-23.614,0.785,0.711
+5,0.0,bursts,Causal Hilbert,onset,4684,21.539,-4.665,0.884,0.886
+5,0.0,bursts,Causal Hilbert,peak,6840,18.446,9.432,0.932,0.939
+5,0.0,bursts,Causal Hilbert,decay,4699,19.977,-5.252,0.9,0.894
+5,0.0,bursts,AR-Hilbert,all,35640,16.853,-8.621,0.937,0.944
+5,0.0,bursts,AR-Hilbert,between,19417,21.681,-7.859,0.897,0.901
+5,0.0,bursts,AR-Hilbert,onset,4684,14.159,-10.402,0.969,0.985
+5,0.0,bursts,AR-Hilbert,peak,6840,11.044,-10.929,0.995,1.0
+5,0.0,bursts,AR-Hilbert,decay,4699,8.044,-6.367,0.992,1.0
+5,0.0,steady,Sine fit,all,35640,2.885,0.081,0.998,1.0
+5,0.0,steady,Causal Hilbert,all,35640,8.526,-8.009,0.995,1.0
+5,0.0,steady,AR-Hilbert,all,35640,8.442,-7.941,0.995,1.0
+10,0.0,bursts,Sine fit,all,35640,4.855,-0.483,0.992,1.0
+10,0.0,bursts,Sine fit,between,19417,7.164,-0.949,0.987,1.0
+10,0.0,bursts,Sine fit,onset,4684,3.907,0.183,0.996,1.0
+10,0.0,bursts,Sine fit,peak,6840,1.269,-0.055,1.0,1.0
+10,0.0,bursts,Sine fit,decay,4699,1.481,0.135,0.999,1.0
+10,0.0,bursts,Causal Hilbert,all,35640,24.413,-11.401,0.857,0.844
+10,0.0,bursts,Causal Hilbert,between,19417,28.878,-22.769,0.849,0.778
+10,0.0,bursts,Causal Hilbert,onset,4684,19.579,-4.313,0.899,0.907
+10,0.0,bursts,Causal Hilbert,peak,6840,18.331,9.503,0.934,0.951
+10,0.0,bursts,Causal Hilbert,decay,4699,19.636,-5.316,0.904,0.901
+10,0.0,bursts,AR-Hilbert,all,35640,12.0,-7.972,0.976,0.993
+10,0.0,bursts,AR-Hilbert,between,19417,13.584,-6.691,0.962,0.987
+10,0.0,bursts,AR-Hilbert,onset,4684,11.675,-10.378,0.988,0.998
+10,0.0,bursts,AR-Hilbert,peak,6840,10.887,-10.873,0.997,1.0
+10,0.0,bursts,AR-Hilbert,decay,4699,7.4,-6.476,0.995,1.0
+10,0.0,steady,Sine fit,all,35640,1.621,0.043,0.999,1.0
+10,0.0,steady,Causal Hilbert,all,35640,8.078,-8.045,0.998,1.0
+10,0.0,steady,AR-Hilbert,all,35640,8.008,-7.952,0.997,1.0
+0,1.5,bursts,Sine fit,all,35640,47.44,-4.637,0.586,0.559
+0,1.5,bursts,Sine fit,between,19417,53.037,-7.54,0.512,0.52
+0,1.5,bursts,Sine fit,onset,4684,38.71,-1.118,0.703,0.636
+0,1.5,bursts,Sine fit,peak,6840,37.354,-2.429,0.725,0.643
+0,1.5,bursts,Sine fit,decay,4699,47.697,-2.31,0.578,0.522
+0,1.5,bursts,Causal Hilbert,all,35640,61.81,15.265,0.398,0.464
+0,1.5,bursts,Causal Hilbert,between,19417,72.353,12.952,0.247,0.374
+0,1.5,bursts,Causal Hilbert,onset,4684,55.154,14.915,0.488,0.523
+0,1.5,bursts,Causal Hilbert,peak,6840,41.464,17.517,0.691,0.642
+0,1.5,bursts,Causal Hilbert,decay,4699,54.5,15.789,0.506,0.521
+0,1.5,bursts,AR-Hilbert,all,35640,29.876,-10.719,0.801,0.785
+0,1.5,bursts,AR-Hilbert,between,19417,40.141,-11.997,0.688,0.652
+0,1.5,bursts,AR-Hilbert,onset,4684,24.037,-11.941,0.878,0.861
+0,1.5,bursts,AR-Hilbert,peak,6840,15.063,-10.929,0.968,0.988
+0,1.5,bursts,AR-Hilbert,decay,4699,14.839,-5.44,0.948,0.962
+0,1.5,steady,Sine fit,all,35640,45.171,-3.74,0.626,0.549
+0,1.5,steady,Causal Hilbert,all,35640,55.406,15.307,0.489,0.512
+0,1.5,steady,AR-Hilbert,all,35640,14.308,-8.555,0.965,0.993

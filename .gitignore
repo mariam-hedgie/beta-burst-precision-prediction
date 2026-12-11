@@ -1,0 +1,22 @@
+# Private notes (kept locally, never published)
+personal-docs/
+
+# Recordings and derived data stay in lab-approved storage
+data/
+intraoperative_data/
+outputs/
+*.ns[1-6]
+*.nev
+*.mat
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

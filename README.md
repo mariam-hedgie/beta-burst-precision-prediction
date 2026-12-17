@@ -16,12 +16,12 @@ The blue trace is a synthetic 20 Hz oscillation. The orange trace is the envelop
 
 ## Project milestones
 
-| Milestone | What it answers |
-|---|---|
-| Known-phase simulation | Checks whether a phase forecast stays accurate as a simulated rhythm rises and fades. A first benchmark compares steady and burst-like signals with known timing. |
-| Recording and timing audit | Where are there uninterrupted signals and a defensible common clock? |
-| Signal and event review | In which intervals can we identify sustained beta activity and define event boundaries? |
-| Offline phase-targeting evaluation | How does timing error change across burst states and across the two recording sites? |
+| Milestone | What it answers | Status |
+|---|---|---|
+| Known-phase simulation | Checks whether a phase forecast stays accurate as a simulated rhythm rises and fades. A first benchmark compares steady and burst-like signals with known timing. | Done |
+| Recording and timing audit | Where are there uninterrupted signals and a defensible common clock? | In progress |
+| Signal and event review | In which intervals can we identify sustained beta activity and define event boundaries? | In progress |
+| Offline phase-targeting evaluation | How does timing error change across burst states and across the two recording sites? | Started: scoring stimulation cycle by cycle (pulses per beta cycle and the phase of each pulse) |
 
 ## Known-phase simulation
 
